@@ -1,0 +1,5 @@
+#!/bin/sh
+# This is a simple entrypoint script for the raft-state-machine project.
+
+# Assuming the binary is built in the Makefile
+./raft-state-machine

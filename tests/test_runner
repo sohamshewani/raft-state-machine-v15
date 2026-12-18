@@ -1,0 +1,9 @@
+#!/bin/sh
+# This is a basic test runner script for the raft-state-machine project.
+# It assumes that all tests are located in the 'tests' directory.
+
+# Run unit tests
+make test-unit
+
+# Run integration tests
+make test-integration
